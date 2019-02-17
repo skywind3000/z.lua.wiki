@@ -1,1 +1,1 @@
-## Use fz.sh for better completion
+## fz.sh for better completion
