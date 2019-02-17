@@ -7,7 +7,7 @@ function _z() { _zlua "$@"; }
 source /path/to/fz.sh
 ```
 
-After that, you can source `fz.sh` in your shell rc. If you are using zsh with antigen, initialize them like this:
+If you are using zsh with antigen, initialize them like this:
 
 ```bash
 antigen boundle skywind3000/z.lua
