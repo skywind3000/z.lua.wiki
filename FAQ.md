@@ -6,10 +6,11 @@
 function _z() { _zlua "$@"; }
 ```
 
-After that, you can source `fz.sh` in your shell rc. If you are using zsh with antigen, you may init them together:
+After that, you can source `fz.sh` in your shell rc. If you are using zsh with antigen, initialize them like this:
 
 ```bash
 antigen boundle skywind3000/z.lua
 antigen boundle changyuheng/fz
+
 function _z() { _zlua "$@"; }
 ```
