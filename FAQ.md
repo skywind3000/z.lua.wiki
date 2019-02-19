@@ -16,7 +16,7 @@ antigen boundle changyuheng/fz
 function _z() { _zlua "$@"; }
 ```
 
-## Use `z` as `cd`
+## How to use `z` as `cd` ?
 
 Paste this script in your `.bashrc` / `.zshrc`:
 ```bash
