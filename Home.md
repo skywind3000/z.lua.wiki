@@ -1,1 +1,4 @@
-Welcome to the z.lua wiki!
+## Content
+
+- [Frequently Asked Questions](FAQ)
+
