@@ -42,7 +42,7 @@ Define a new `zf2` shell function to override `z -I`:
 
 ```bash
 function zf2() {
-    local $dest="$(z -l "$@" | fzf --nth 2 --reverse --inline-info --tac +s -e --height 35%)"
+    local $dest="$(z -l "$@"|fzf --nth 2 --reverse --inline-info --tac +s -e --height 35%)"
     [ -n "$dest" ] && cd "$dest"
 }
 ```
