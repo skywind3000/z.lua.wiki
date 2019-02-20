@@ -36,7 +36,7 @@ If you wish, you can remove `+s` by:
 export _ZL_FZF_FLAG="-e"
 ```
 
-## Define your own -I behavior
+## Define a new "z -I"
 
 Define a new `zf2` shell function to override `z -I`:
 
