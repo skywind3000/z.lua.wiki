@@ -52,6 +52,6 @@ or just ignore the `frecent` order:
 ```bash
 function zii() {
     local $dir="$(z -l -s "$@"|fzf ---reverse -e --height 35%)"
-    [ -n "$dir" ] && cd "$dest"
+    [ -n "$dir" ] && cd "$dir"
 }
 ```
