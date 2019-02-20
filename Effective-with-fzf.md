@@ -38,10 +38,10 @@ export _ZL_FZF_FLAG="-e"
 
 ## Define a new "z -I"
 
-Define a new `zf2` shell function to override `z -I`:
+Define a new `zii` shell function to override `z -I`:
 
 ```bash
-function zf2() {
+function zii() {
     local $dest="$(z -l "$@"|fzf --nth 2 --reverse --inline-info --tac +s -e --height 35%)"
     [ -n "$dest" ] && cd "$dest"
 }
