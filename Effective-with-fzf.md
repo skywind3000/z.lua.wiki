@@ -36,7 +36,7 @@ If you wish, you can remove `+s` by:
 export _ZL_FZF_FLAG="-e"
 ```
 
-## Sort directories by alphabet in fzf
+## Sort directories by alphabet
 
 Set `$_ZL_FZF_SORT` to 1 to sort directories by alphabet in fzf:
 
