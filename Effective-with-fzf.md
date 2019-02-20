@@ -25,3 +25,24 @@ Now, you have inputed two keyword `git` and `sk`, only one path is left. Press e
 NOTE: keywords are not required to be in order in fzf, `/home/skywind/github/vim` can be matched with `git sk` or `sk git`. So, when you are using fzf, you can always append a space followed by a new keyword.
 
 Remember to set your `$TERM` to `xterm-256color`.
+
+## _ZL_FZF_FLAG
+
+If you are not satisfied with the default fzf parameter, you can override them by `$_ZL_FZF_FLAG`, which is default to `+s -e`. `+s` (`--no-sort`) will keep the input in default order and `-e` will use space to split keywords.
+
+If you wish, you can remove `+s` by:
+
+```bash
+export _ZL_FZF_FLAG="-e"
+```
+
+## Define your own -I behavior
+
+Define a new `zf` shell function to override `z -I`:
+
+```bash
+function zf() {
+    local $dest="$(z -l "$@" | fzf --nth 2 --reverse --inline-info --tac +s -e --height 35%)"
+    [ -n "$dest" ] && cd "$dest"
+}
+```
