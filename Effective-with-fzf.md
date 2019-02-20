@@ -36,6 +36,14 @@ If you wish, you can remove `+s` by:
 export _ZL_FZF_FLAG="-e"
 ```
 
+## Sort directories by alphabet in fzf
+
+Set `$_ZL_FZF_SORT` to 1 to sort directories by alphabet in fzf:
+
+```bash
+export _ZL_FZF_SORT=1
+```
+
 ## Define a new "z -I"
 
 Define a new `zii` shell function to override `z -I`:
