@@ -45,12 +45,12 @@ for zsh:
 These two scripts above can be used for pre-warm `.zlua` database.
 
 
-## Define your own -I behavior
+## Define a new `z -I`
 
-Define a new `zf2` shell function to override `z -I`:
+Define a new `zii` shell function to override `z -I`:
 
 ```bash
-function zf2() {
+function zii() {
     local $dest="$(z -l "$@"|fzf --nth 2 --reverse --inline-info --tac +s -e --height 35%)"
     [ -n "$dest" ] && cd "$dest"
 }
