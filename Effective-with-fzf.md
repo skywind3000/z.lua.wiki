@@ -50,7 +50,7 @@ Define a new `zii` shell function to override `z -I`:
 
 ```bash
 function zii() {
-    local $dir="$(z -l "$@"|fzf --nth 2 --reverse --inline-info --tac +s -e --height 35%)"
+    local $dir="$(z -l "$@"|fzf --nth 2.. --reverse --inline-info --tac +s -e --height 35%)"
     [ -n "$dir" ] && cd "$dir"
 }
 ```
