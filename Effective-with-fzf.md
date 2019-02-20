@@ -8,4 +8,14 @@ History directories matching `vim` will be sorted by `frecent` and sent to fzf:
 
 ![](https://github.com/skywind3000/z.lua/blob/master/images/step1.png)
 
-You can use arrow key `UP`/`DOWN` (as well as `CTRL`+`J`/`K`) to move around the indicator (`>` symbol) then `<ENTER>` to accept or `<ESC>`/`CTRL+D` to give up.
+You can use arrow key `UP`/`DOWN` (as well as `CTRL`+`J`/`K`) to move around the cursor (red `>` symbol) then `<ENTER>` to accept or `<ESC>`/`CTRL+D` to give up.
+
+If you are not satisfied with the result, continue to input some **space separated keywords** to filter the result:
+
+![](https://github.com/skywind3000/z.lua/blob/master/images/step2.png)
+
+After input keyword `git`, only 6 paths are left. You may want to use cursor to select one, or continue input one more keyword:
+
+![](https://github.com/skywind3000/z.lua/blob/master/images/step4.png)
+
+Now, you have inputed two keyword `git` and `sk`, only one path is left. Press enter to select or `<Backspace>` to modify your keywords, or `<ESC>` to give up.
