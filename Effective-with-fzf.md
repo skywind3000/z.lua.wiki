@@ -8,7 +8,7 @@ History directories matching `vim` will be sorted by `frecent` and sent to fzf:
 
 ![](https://github.com/skywind3000/z.lua/blob/master/images/step1.png)
 
-The first column is the `frecent` of a directory, the higher `frecent` comes with the higher rank.
+The first column is the `frecent` of a directory, the higher `frecent` comes with the higher rank. It is convenience because the directory you are most likely to choose will be easier to be found.
 
 You can use arrow key `UP`/`DOWN` (as well as `CTRL`+`J`/`K`) to move around the cursor (red `>` symbol) then `<ENTER>` to accept or `<ESC>`/`CTRL+D` to give up.
 
