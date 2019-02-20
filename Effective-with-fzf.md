@@ -19,3 +19,5 @@ After input keyword `git`, only 6 paths are left. You may want to use cursor to 
 ![](https://github.com/skywind3000/z.lua/blob/master/images/step4.png)
 
 Now, you have inputed two keyword `git` and `sk`, only one path is left. Press enter to select or `<Backspace>` to modify your keywords, or `<ESC>` to give up.
+
+NOTE: keywords are not required to be in order in fzf, so `/home/skywind/github/vim` can be matched with `git sk` or `sk git`.
