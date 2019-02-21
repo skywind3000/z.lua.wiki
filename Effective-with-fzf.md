@@ -38,10 +38,25 @@ export _ZL_FZF_FLAG="-e"
 
 ## Sort directories by alphabet
 
-Set `$_ZL_FZF_SORT` to 1 to sort directories by alphabet in fzf:
+Set `$_ZL_INT_SORT` to 1 to sort directories by alphabet in interactive mode (both `-i` and `-I`):
 
 ```bash
-export _ZL_FZF_SORT=1
+export _ZL_INT_SORT=1
+```
+
+## Change fzf height
+
+Option `$_ZL_FZF_HEIGHT` to control `--height` parameter in fzf:
+
+```bash
+# fzf: full screen
+export _ZL_FZF_HEIGHT=0
+
+# fzf: 30 lines
+export _ZL_FZF_HEIGHT=30
+
+# fzf: 35% of lines
+export _ZL_FZF_HEIGHT="35%"
 ```
 
 ## Define a new "z -I"
