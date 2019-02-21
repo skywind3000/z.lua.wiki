@@ -55,7 +55,7 @@ export _ZL_FZF_HEIGHT=0
 # fzf: 30 lines
 export _ZL_FZF_HEIGHT=30
 
-# fzf: 35% of lines
+# fzf: 35% of screen height
 export _ZL_FZF_HEIGHT="35%"
 ```
 
