@@ -68,4 +68,5 @@ function zii() {
 ## How to input a hyphen `-` in the keyword.
 
 Q: There is a `~/Documents/github/vue-my-ui` directory, but when I use `z vue-my-ui` the directory cannot be matched.
+
 A: `-` is a reserved character in lua regexp. you can use either `z vue%-my%-ui` or `z vue my ui`.
