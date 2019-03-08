@@ -73,7 +73,7 @@ A: `-` is a reserved character in lua regexp. you can use either `z vue%-my%-ui`
 
 ## How to integrate z.lua to ranger ?
 
-The ranger integration script will provide a `z` command in ranger` and will track directories changes in ranger too.
+The ranger integration script will provide a `z` command in ranger and will track directories changes in ranger too.
 
 Copy `ranger_zlua.py` to your `~/.config/ranger/plugins` folder, and set environment variable in your shell rc:
 
