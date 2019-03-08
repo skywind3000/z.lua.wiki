@@ -70,3 +70,13 @@ function zii() {
 Q: There is a `~/Documents/github/vue-my-ui` directory, but when I use `z vue-my-ui` the directory cannot be matched.
 
 A: `-` is a reserved character in lua regexp. you can use either `z vue%-my%-ui` or `z vue my ui`.
+
+## How to integrate z.lua to `ranger` ?
+
+The ranger integration script will provide a `z` command in `ranger` and will track directories changes inside `ranger`.
+
+Copy `ranger_zlua.py` to your `~/.config/ranger/plugins` folder, and set environment variable in your shell rc:
+
+```bash
+export RANGER_ZLUA="/path/to/z.lua"
+```
