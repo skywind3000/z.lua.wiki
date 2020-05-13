@@ -47,8 +47,8 @@ source /path/to/fz.sh
 If you are using zsh with antigen, initialize them like this:
 
 ```bash
-antigen boundle skywind3000/z.lua
-antigen boundle changyuheng/fz
+antigen bundle skywind3000/z.lua
+antigen bundle changyuheng/fz
 
 function _z() { _zlua "$@"; }
 ```
